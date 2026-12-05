@@ -1,0 +1,99 @@
+{
+  "openai_api_key": "",
+  "openai_model": "gpt-4o-mini",
+  "risk_ayarlari": {
+    "max_islem_tl": 100000,
+    "max_tek_hisse_yuzde": 35.0,
+    "min_teknik_puan": 65,
+    "varsayilan_stop_loss_yuzde": 3.0,
+    "varsayilan_take_profit_yuzde": 5.0,
+    "gunluk_kar_hedefi_tl": 3000.0,
+    "kar_koruma_yuzde": 50.0,
+    "iz_suren_stop_aktif": true,
+    "max_pozisyon_yuzde": 35.0,
+    "tam_otomatik_emir": true,
+    "oyun_modu": true,
+    "komisyon_yuzde": 0.2
+  },
+  "izleme_listesi": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "XRP",
+    "AVAX",
+    "ADA",
+    "DOGE",
+    "DOT",
+    "LINK",
+    "BNB",
+    "LTC",
+    "TRX",
+    "SHIB",
+    "UNI",
+    "ATOM",
+    "NEAR",
+    "APT",
+    "ARB",
+    "OP",
+    "SUI",
+    "TON",
+    "PEPE",
+    "FET",
+    "INJ",
+    "AAVE",
+    "ALGO",
+    "FIL",
+    "XLM",
+    "SEI",
+    "TIA"
+  ],
+  "ajanlar": [
+    {
+      "id": 1,
+      "ad": "1. Kripto Temel & Piyasa Analisti",
+      "rol": "BTC/ETH dominansını, kripto para akışını ve coin projelerinin temel gücünü yorumlar.",
+      "talimat": "Sen 7/24 kripto para piyasası temel ve piyasa analistisin."
+    },
+    {
+      "id": 2,
+      "ad": "2. Kripto Teknik Analiz Uzmanı",
+      "rol": "RSI, EMA9/21, MACD, SMA20/50 ve destek/direnç kırılımlarını inceler; %5 kâr marjı arar.",
+      "talimat": "Sen kripto para teknik analiz uzmanısın."
+    },
+    {
+      "id": 3,
+      "ad": "3. Kripto Momentum & Duygu Analisti",
+      "rol": "Hacim patlamalarını, fiyat momentumunu ve olası sert geri çekilme risklerini değerlendirir.",
+      "talimat": "Sen kripto piyasa psikolojisi ve momentum analistisin."
+    },
+    {
+      "id": 4,
+      "ad": "4. Kâr Marjı & Strateji Ajanı",
+      "rol": "Günlük 3.000 TL kâr hedefi doğrultusunda en kârlı coinleri seçip %5 TP / %3 SL stratejisi kurar.",
+      "talimat": "Sen kripto kâr marjı ve trade stratejisi uzmanısın."
+    },
+    {
+      "id": 5,
+      "ad": "5. Risk & Kasa Koruma Denetçisi (%3 SL / %50 Koruma)",
+      "rol": "Tek coine tüm parayı basmayı engeller, %3 stop-loss uygular ve elde edilen kârın %50'sini koruma kasasına ayırır.",
+      "talimat": "Sen baş risk ve kasa koruma yöneticisisin."
+    },
+    {
+      "id": 6,
+      "ad": "6. Baş Koordinatör (Midas Kripto Emir Taslağı)",
+      "rol": "Tüm ajanların tartışmasını sürdürür, günlük 3.000 TL borç/hedef takibini yapar ve Midas emrini üretir.",
+      "talimat": "Sen 6 ajanlı kripto konseyinin Baş Koordinatörüsün."
+    }
+  ],
+  "portfoy": {
+    "nakit_tl": 500.0,
+    "pozisyonlar": {},
+    "korunan_kar_kasasi_tl": 0.0,
+    "gunluk_gerceklesen_kar_tl": 0.0,
+    "gunluk_kar_tarih": "2026-12-05",
+    "bakiye_son_teyit": "",
+    "bakiye_kaynak": "Yerel"
+  },
+  "emir_taslaklari": [],
+  "midas_islem_gunlugu": []
+}
