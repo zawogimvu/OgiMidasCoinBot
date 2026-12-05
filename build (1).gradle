@@ -1,0 +1,15 @@
+apply plugin: 'com.android.application'
+android {
+    namespace 'com.ogimidas.coinbot'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.ogimidas.coinbot"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes {
+        release { minifyEnabled false }
+    }
+}
